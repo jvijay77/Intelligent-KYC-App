@@ -1,0 +1,137 @@
+{
+  "hotwire": {
+    "documents": [
+      {
+        "name": "Vendor_RFP_Scope_Document_Round 2_final_17Sep25.pdf",
+        "type": "Company Profile",
+        "chunks": 20,
+        "timestamp": "2025-09-27T14:43:40.668338"
+      }
+    ],
+    "last_updated": "2025-09-27T14:43:40.668293"
+  },
+  "Prodapt": {
+    "documents": [
+      {
+        "name": "Prodapt_101 Aparna.pdf",
+        "type": "Company Profile",
+        "chunks": 37,
+        "timestamp": "2025-09-27T15:21:57.536307"
+      },
+      {
+        "name": "Prodapt Accelerators and case studies.pdf",
+        "type": "Company Profile",
+        "chunks": 15,
+        "timestamp": "2025-09-27T15:21:58.808502"
+      },
+      {
+        "name": "Enterprise AI Adoption-ebook 29-05-2025.pdf",
+        "type": "Company Profile",
+        "chunks": 28,
+        "timestamp": "2025-09-27T15:22:02.041498"
+      },
+      {
+        "name": "Prodapt_101 Aparna.pdf",
+        "type": "Company Profile",
+        "chunks": 37,
+        "timestamp": "2025-09-27T15:22:05.595371"
+      },
+      {
+        "name": "Prodapt Accelerators and case studies.pdf",
+        "type": "Company Profile",
+        "chunks": 15,
+        "timestamp": "2025-09-27T15:22:06.726261"
+      },
+      {
+        "name": "Enterprise AI Adoption-ebook 29-05-2025.pdf",
+        "type": "Company Profile",
+        "chunks": 28,
+        "timestamp": "2025-09-27T15:22:09.653274"
+      },
+      {
+        "name": "Prodapt corporate deck.pdf",
+        "type": "Company Profile",
+        "chunks": 14,
+        "timestamp": "2025-09-27T15:22:10.808776"
+      },
+      {
+        "name": "Prodapt Intro Data and AI capabilities Satish Biilakota.pdf",
+        "type": "Company Profile",
+        "chunks": 117,
+        "timestamp": "2025-09-27T15:22:22.964524"
+      },
+      {
+        "name": "Synapt_Tech 29-05-2025.pdf",
+        "type": "Company Profile",
+        "chunks": 44,
+        "timestamp": "2025-09-27T15:22:27.092601"
+      }
+    ],
+    "last_updated": "2025-09-27T15:22:27.092605"
+  },
+  "DFNL": {
+    "documents": [
+      {
+        "name": "Prodapt_101 Aparna.pdf",
+        "type": "Contract",
+        "chunks": 37,
+        "timestamp": "2025-09-27T15:25:22.126708"
+      },
+      {
+        "name": "Prodapt Accelerators and case studies.pdf",
+        "type": "Contract",
+        "chunks": 15,
+        "timestamp": "2025-09-27T15:25:23.524549"
+      },
+      {
+        "name": "Enterprise AI Adoption-ebook 29-05-2025.pdf",
+        "type": "Contract",
+        "chunks": 28,
+        "timestamp": "2025-09-27T15:25:26.417127"
+      },
+      {
+        "name": "Prodapt_101 Aparna.pdf",
+        "type": "Contract",
+        "chunks": 37,
+        "timestamp": "2025-09-27T15:25:30.191633"
+      },
+      {
+        "name": "Prodapt Accelerators and case studies.pdf",
+        "type": "Contract",
+        "chunks": 15,
+        "timestamp": "2025-09-27T15:25:31.402844"
+      },
+      {
+        "name": "Enterprise AI Adoption-ebook 29-05-2025.pdf",
+        "type": "Contract",
+        "chunks": 28,
+        "timestamp": "2025-09-27T15:25:34.463687"
+      },
+      {
+        "name": "Prodapt corporate deck.pdf",
+        "type": "Contract",
+        "chunks": 14,
+        "timestamp": "2025-09-27T15:25:35.549048"
+      },
+      {
+        "name": "Prodapt Intro Data and AI capabilities Satish Biilakota.pdf",
+        "type": "Contract",
+        "chunks": 117,
+        "timestamp": "2025-09-27T15:25:47.540178"
+      },
+      {
+        "name": "Synapt_Tech 29-05-2025.pdf",
+        "type": "Contract",
+        "chunks": 44,
+        "timestamp": "2025-09-27T15:25:51.168097"
+      },
+      {
+        "name": "ServiceNow Partner Selection RFI v1.0.pdf",
+        "type": "Contract",
+        "chunks": 16,
+        "timestamp": "2025-09-27T15:25:52.950256"
+      }
+    ],
+    "last_updated": "2025-09-27T15:25:52.950262"
+  }
+}
